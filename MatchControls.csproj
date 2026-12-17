@@ -20,8 +20,12 @@
     <PackageReference Include="BepInEx.Core" Version="5.*" />
     <PackageReference Include="BepInEx.PluginInfoProps" Version="2.*" />
 		<PackageReference Include="UnityEngine.Modules" Version="2021.3.45" IncludeAssets="compile" />
-		<Reference Include="ChatCommands" HintPath="lib/ChatCommands.dll" />
   </ItemGroup>
+
+	<ItemGroup>
+		<Reference Include="ComputerysModdingUtilities" HintPath="lib/ComputerysModdingUtilities.dll" />
+		<Reference Include="ChatCommands" HintPath="lib/ChatCommands.dll" />
+	</ItemGroup>
   
   <ItemGroup Condition="'$(TargetFramework.TrimEnd(`0123456789`))' == 'net'">
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.2" PrivateAssets="all" />

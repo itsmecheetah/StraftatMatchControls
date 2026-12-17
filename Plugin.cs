@@ -1,5 +1,8 @@
 ﻿using BepInEx;
 using BepInEx.Logging;
+using ComputerysModdingUtilities;
+
+[assembly: StraftatMod(isVanillaCompatible: false)]
 
 namespace MatchControls;
 
